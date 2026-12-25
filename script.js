@@ -44,7 +44,7 @@ function blowCandle() {
     flame.classList.add("off");
 
     wishText.innerHTML =
-        "May all your wishes come true, Sayang! ❤️";
+        "May all your wishes come true, Cantikkuu! ❤️";
 
     wishButton.innerHTML =
         "Your wish is sent! ✨";

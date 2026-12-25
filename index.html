@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday, Sayang! ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-hearts" id="backgroundHearts"></div>
+
+    <!-- MUSIC -->
+    <audio id="backgroundMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicButton" onclick="toggleMusic()">
+        ♫ Music
+    </button>
+
+    <!-- PAGE 1: OPENING -->
+    <section class="page active" id="opening">
+
+        <div class="opening-content">
+
+            <div class="small-heart">♡</div>
+
+            <p class="eyebrow">A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+
+            <h1>
+                Happy Birthday,
+                <span>My Love!</span>
+            </h1>
+
+            <p class="opening-description">
+                Today is all about you, Sayang.
+                I prepared something special just for you.
+            </p>
+
+            <div class="opening-decoration">
+                ✨ ♡ ✨
+            </div>
+
+            <button class="main-button" onclick="goToPage('cake')">
+                Open Your Surprise
+                <span>♡</span>
+            </button>
+
+            <p class="bottom-note">
+                Made with love, especially for you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 2: BIRTHDAY CAKE -->
+    <section class="page" id="cake">
+
+        <div class="section-content">
+
+            <p class="eyebrow">MAKE A WISH</p>
+
+            <h2 class="section-title">
+                A Little Birthday Magic
+            </h2>
+
+            <p class="section-description">
+                Sebelum melanjutkan, buatlah satu permohonan
+                kecil dari dalam hatimu. ❤️
+            </p>
+
+            <div class="cake-area">
+
+                <div class="candle">
+                    <div class="flame" id="flame"></div>
+                    <div class="wick"></div>
+                </div>
+
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+
+                <div class="cake-plate"></div>
+
+            </div>
+
+            <p class="wish-text" id="wishText">
+                Close your eyes and make a wish...
+            </p>
+
+            <button class="main-button" id="wishButton" onclick="blowCandle()">
+                Blow the Candle 🕯️
+            </button>
+
+            <button class="text-button" onclick="goToPage('gift')">
+                Continue to your gift →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 3: GIFT -->
+    <section class="page" id="gift">
+
+        <div class="section-content">
+
+            <p class="eyebrow">A LITTLE PRESENT FOR YOU</p>
+
+            <h2 class="section-title">
+                Something Just For You
+            </h2>
+
+            <p class="section-description">
+                Ada satu hadiah kecil yang sudah aku siapkan.
+                Coba buka, Sayang! 🎀
+            </p>
+
+            <div class="gift-container" id="giftContainer"
+                 onclick="openGift()">
+
+                <div class="gift-box">
+
+                    <div class="gift-lid" id="giftLid">
+                        <div class="gift-ribbon"></div>
+                        <div class="gift-bow">🎀</div>
+                    </div>
+
+                    <div class="gift-body">
+                        <div class="gift-ribbon vertical"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="gift-hint" id="giftHint">
+                Tap the gift to open it! ♡
+            </p>
+
+            <button class="main-button hidden" id="letterButton"
+                    onclick="goToPage('letter')">
+                Read My Letter 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 4: LOVE LETTER -->
+    <section class="page" id="letter">
+
+        <div class="letter-section">
+
+            <p class="eyebrow">WORDS FROM MY HEART</p>
+
+            <h2 class="section-title">
+                A Letter For You
+            </h2>
+
+            <div class="letter-paper">
+
+                <div class="letter-decoration">♡</div>
+
+                <h3>My Dearest Sayang,</h3>
+
+                <p>
+                    Happy birthday, Sayang! ❤️
+                </p>
+
+                <p>
+                    Hari ini adalah hari yang spesial, karena
+                    seseorang yang begitu berarti dalam hidupku
+                    sedang bertambah usia.
+                </p>
+
+                <p>
+                    Aku ingin mengucapkan terima kasih karena
+                    sudah hadir dalam hidupku. Terima kasih
+                    untuk setiap senyuman, cerita, perhatian,
+                    dan hal-hal sederhana yang mungkin tidak
+                    selalu aku ungkapkan, tetapi selalu aku hargai.
+                </p>
+
+                <p>
+                    Aku tahu bahwa perjalanan hidup tidak selalu
+                    mudah. Akan ada hari ketika kamu merasa lelah,
+                    sedih, atau bahkan meragukan dirimu sendiri.
+                    Tapi aku ingin kamu tahu bahwa kamu adalah
+                    seseorang yang berharga dan pantas mendapatkan
+                    banyak hal baik dalam hidup ini.
+                </p>
+
+                <p>
+                    Di usia barumu ini, aku berharap semua
+                    impianmu perlahan menjadi kenyataan.
+                    Semoga kamu selalu diberikan kesehatan,
+                    kebahagiaan, kekuatan, dan keberanian untuk
+                    mengejar semua yang kamu inginkan.
+                </p>
+
+                <p>
+                    Aku juga berharap kita bisa terus bertumbuh
+                    bersama, belajar memahami satu sama lain,
+                    saling mendukung, dan menciptakan lebih banyak
+                    kenangan indah.
+                </p>
+
+                <p>
+                    Aku mungkin tidak selalu bisa menjadi
+                    seseorang yang sempurna. Namun, aku akan
+                    terus belajar untuk menjadi seseorang yang
+                    bisa membuatmu merasa dicintai dan dihargai.
+                </p>
+
+                <p>
+                    Once again, happy birthday, my love.
+                    Never forget how special you are to me.
+                </p>
+
+                <p class="letter-closing">
+                    With all my love,
+                </p>
+
+                <h3 class="signature">
+                    Your Favorite Person ♡
+                </h3>
+
+                <div class="letter-decoration bottom">♡</div>
+
+            </div>
+
+            <button class="main-button" onclick="goToPage('memories')">
+                Our Beautiful Memories 📸
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 5: MEMORIES -->
+    <section class="page" id="memories">
+
+        <div class="section-content memories-content">
+
+            <p class="eyebrow">EVERY MOMENT MATTERS</p>
+
+            <h2 class="section-title">
+                Our Little Memories
+            </h2>
+
+            <p class="section-description">
+                Beberapa momen sederhana yang selalu ingin
+                aku simpan dalam ingatan. ❤️
+            </p>
+
+            <div class="gallery">
+
+                <div class="photo-card">
+                    <img src="images/photo1.jpg" alt="Our Memory 1">
+                    <p>One of my favorite moments ♡</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo2.jpg" alt="Our Memory 2">
+                    <p>Beautiful days with you</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo3.jpg" alt="Our Memory 3">
+                    <p>My favorite person</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo4.jpg" alt="Our Memory 4">
+                    <p>More memories to come ♡</p>
+                </div>
+
+            </div>
+
+            <button class="main-button" onclick="goToPage('final')">
+                One Last Surprise ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 6: FINAL -->
+    <section class="page" id="final">
+
+        <div class="final-content">
+
+            <div class="final-heart">♥</div>
+
+            <p class="eyebrow">AND FINALLY...</p>
+
+            <h1>
+                Happy Birthday,
+                <span>My Everything.</span>
+            </h1>
+
+            <p class="final-message">
+                Semoga dunia selalu punya alasan
+                untuk membuatmu tersenyum.
+                Terima kasih sudah menjadi bagian
+                dari ceritaku.
+
+                <br><br>
+
+                I am so lucky to have you.
+                Here's to more birthdays,
+                more memories, and more love.
+
+                <br><br>
+
+                I love you, Sayang. ❤️
+            </p>
+
+            <div class="final-decoration">
+                ✨ ♡ ✨
+            </div>
+
+            <button class="main-button"
+                    onclick="goToPage('opening')">
+                Replay Our Surprise ♡
+            </button>
+
+            <p class="bottom-note">
+                Forever grateful for you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
